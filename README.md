@@ -33,3 +33,5 @@ Datatbase work
 
 
 - php artisan key:generate --show
+
+- php artisan db:seed [for admin logging functionality]

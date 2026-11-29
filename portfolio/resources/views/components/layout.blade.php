@@ -12,6 +12,7 @@
             <a href="/" class="text-xl font-bold tracking-tight">Joy<span class="text-indigo-600">.</span></a>
             <div class="flex items-center gap-8 text-sm font-medium text-stone-600">
                 <a href="/" class="hover:text-stone-900">Home</a>
+                <a href="/admin/projects" class="hover:text-stone-900">Admin</a>
                 <a href="/about" class="hover:text-stone-900">About</a>
             </div>
         </nav>
